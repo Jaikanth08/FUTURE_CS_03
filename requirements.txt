@@ -1,0 +1,5 @@
+flask
+pycryptodome
+flask-jwt-extended
+python-dotenv
+werkzeug
